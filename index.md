@@ -32,11 +32,12 @@ Source: [xkcd](https://xkcd.com/1425/)
 * **[Final Project information](project)**
 
 **News:** 
-* Practice midterm exams are available: [midterm 1](/assets/exams/midterm_1.pdf), [solutions 1](/assets/exams/midterm_1_solutions.pdf),
-[midterm 2](/assets/exams/midterm_2.pdf), [solutions 2](/assets/exams/midterm_2_solutions.pdf),
-[midterm 3](/assets/exams/midterm_3.pdf), [solutions 3](/assets/exams/midterm_3_solutions.pdf). 
-[midterm 4](/assets/exams/midterm_4.pdf), [solutions 4](/assets/exams/midterm_4_solutions.pdf). 
-Note: You may ignore any questions that mention k-nearest neighbors or kernels, as we are not covering these topics this semester.
+* Practice final exams are available: 
+[final 1](/assets/exams/final_1.pdf), [solutions 1](/assets/exams/final_1_solutions.pdf),
+[final 2](/assets/exams/final_2.pdf), [solutions 2](/assets/exams/final_2_solutions.pdf),
+[final 3](/assets/exams/final_3.pdf), [solutions 3](/assets/exams/final_3_solutions.pdf). 
+[final 4](/assets/exams/final_4.pdf), [solutions 4](/assets/exams/final_4_solutions.pdf). 
+Note: You may ignore any questions that mention k-nearest neighbors, kernels, Gaussian Mixture Models, or the EM algorithm, as we are not covering these topics this semester.
 * Homework 4 has been released {{ hw4 | strip_newlines }}. It is due **Monday, November 30**.
 * If you want to review prerequisite material for this class, I have a list of recommended [resources](#resources) below.
 
