@@ -172,9 +172,9 @@ All assignments are due by **11:59pm** on the indicated date.
 |Fri Nov 20|No Section  [](){: .schedule-break}| |
 |Mon Nov 23|Fairness in Machine Learning, Privacy ([slides](/assets/lectures/24_fairness.pdf)) | FAML 1-4 | 
 |Nov 25-27|No class or section (Thanksgiving Break) [](){: .schedule-break}|
-|Mon Nov 30|Large Language Models | | **Homework 4 due**
-|Wed Dec 2 |Conclusion |
-|Fri Dec 4 |Section: Final Exam preparation [](){: .schedule-section}| | 
+|Mon Nov 30|Large Language Models ([slides](/assets/lectures/25_llms.pdf))  | | **Homework 4 due**
+|Wed Dec 2 |Final Exam preparation |
+|Fri Dec 4 |No Section [](){: .schedule-break}| | 
 |Fri Dec 11|**Final Exam, 2-4pm** [](){:.schedule-exam} | | **Project Final Report due Monday, December 7**|
 {: .schedule #schedule-table}
 
